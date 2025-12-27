@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Signup</title>
+
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Poppins",sans-serif;
+    }
+
+    body{
+        background: #34c7c7;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+    }
+
+    .container{
+        display: flex;
+        gap: 40px;
+    }
+
+    .card{
+        width: 380px;
+        background: #fff;
+        padding: 40px;
+        border-radius: 14px;
+        box-shadow: 0 5px 25px rgba(0,0,0,0.12);
+    }
+
+    .card h2{
+        text-align: center;
+        font-size: 28px;
+        margin-bottom: 24px;
+        font-weight: 700;
+        color: #222;
+    }
+
+    .input-box{
+        margin-bottom: 16px;
+    }
+
+    .input-box input{
+        width: 100%;
+        padding: 14px;
+        border: 1.5px solid #dcdcdc;
+        border-radius: 8px;
+        font-size: 15px;
+        outline: none;
+    }
+
+    .btn{
+        width: 100%;
+        padding: 14px;
+        background: #006adf;
+        border: none;
+        font-size: 16px;
+        border-radius: 8px;
+        color: white;
+        font-weight: 600;
+        cursor: pointer;
+    }
+
+    .text{
+        text-align: center;
+        font-size: 14px;
+        margin: 16px 0;
+        color: #4b4b4b;
+    }
+
+    .text a{
+        text-decoration: none;
+        color: #005ec7;
+    }
+
+    .divider{
+        display: flex;
+        align-items: center;
+        margin: 18px 0;
+    }
+
+    .divider::before,
+    .divider::after{
+        content: "";
+        flex: 1;
+        height: 1px;
+        background: #dcdcdc;
+    }
+
+    .divider span{
+        margin: 0 12px;
+        font-size: 14px;
+        color: #6b6b6b;
+    }
+
+    /* Social Buttons */
+    .social-btn{
+        width: 100%;
+        padding: 12px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        border-radius: 8px;
+        font-size: 15px;
+        font-weight: 500;
+        text-decoration: none;
+        margin-bottom: 10px;
+    }
+
+    .facebook{
+        background: #4367b2;
+        color: #fff;
+    }
+
+    .google{
+        background: #efefef;
+        color: #444;
+    }
+
+    .icon{
+        width: 20px;
+    }
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <div class="card">
+        <h2>Signup</h2>
+
+        <div class="input-box">
+            <input type="email" placeholder="Email">
+        </div>
+
+        <div class="input-box">
+            <input type="password" placeholder="Create password">
+        </div>
+
+        <div class="input-box">
+            <input type="password" placeholder="Confirm password">
+        </div>
+
+        <button class="btn">Signup</button>
+
+        <div class="text">
+            Already have an account? <a href="login.html">Login</a>
+        </div>
+
+        <div class="divider"><span>Or</span></div>
+
+        <a class="social-btn facebook" href="https://www.facebook.com">
+            <img class="icon" src="https://img.icons8.com/color/48/facebook-new.png">
+            Login with Facebook
+        </a>
+
+        <a class="social-btn google" href="https://accounts.google.com">
+            <img class="icon" src="https://img.icons8.com/color/48/google-logo.png">
+            Login with Google
+        </a>
+    </div>
+</div>
+
+</body>
+</html>
